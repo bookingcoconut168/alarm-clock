@@ -1,0 +1,1 @@
+{"description":"Your Alarm Clock's Resignation Letter, In One Line — make.fun entry","license":"MIT","main":"main.ts","name":"alarm-clock","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
